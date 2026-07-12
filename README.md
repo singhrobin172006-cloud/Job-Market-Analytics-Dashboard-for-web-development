@@ -1,5 +1,5 @@
 # 📊 Job & Internship Market Decision System
-### Data-Driven Career Intelligence Platform | Power BI • Looker Studio • Python • Excel
+### Data-Driven Career Intelligence Platform |  • Looker Studio • Python • Excel
 
 > Transforming **51,090+ job and internship listings** into actionable business insights for career planning, workforce analysis, and strategic decision-making.
 
